@@ -1,7 +1,7 @@
 #include <algorithm>
 #include <cmath>
 #include <Config.h>
-#include "glsl_CombinerProgramUniformFactory.h"
+#include "glsl_CombinerProgramUniformFactoryAccurate.h"
 #include <Graphics/Parameters.h>
 #include <Graphics/Context.h>
 
@@ -20,7 +20,9 @@
 #undef min
 #endif
 
-namespace glsl {
+using namespace glsl;
+
+namespace glsl::Accurate {
 
 /*---------------Uniform-------------*/
 

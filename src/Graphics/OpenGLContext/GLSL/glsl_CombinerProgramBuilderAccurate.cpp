@@ -6,11 +6,11 @@
 #include "glsl_ShaderPart.h"
 #include "glsl_CombinerInputs.h"
 #include "glsl_CombinerProgramImpl.h"
-#include "glsl_CombinerProgramBuilder.h"
-#include "glsl_CombinerProgramUniformFactory.h"
+#include "glsl_CombinerProgramBuilderAccurate.h"
+#include "glsl_CombinerProgramUniformFactoryAccurate.h"
 #include "GraphicsDrawer.h"
 
-using namespace glsl;
+namespace glsl::Accurate {
 
 class TextureConvert {
 public:
@@ -3176,4 +3176,5 @@ CombinerProgramBuilder::~CombinerProgramBuilder()
 bool CombinerProgramBuilder::isObsolete() const
 {
 	return m_combinerOptionsBits != graphics::CombinerProgram::getShaderCombinerOptionsBits();
+}
 }
